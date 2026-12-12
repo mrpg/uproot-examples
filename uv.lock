@@ -1672,7 +1672,7 @@ requires-dist = [
 [[package]]
 name = "uproot-science"
 version = "0.14.1"
-source = { git = "https://github.com/mrpg/uproot.git?rev=main#31dd0026c1b2d798f81128bd90d1ecb5dc79683b" }
+source = { git = "https://github.com/mrpg/uproot.git?rev=main#ed91925f34c112f019c9447f4c66b91699843bf0" }
 dependencies = [
     { name = "anyio" },
     { name = "appendmuch" },
