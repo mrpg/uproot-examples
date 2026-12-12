@@ -183,6 +183,8 @@ class InputValidationBootstrapClasses(Page):
                 label=safe(
                     "What is the conversion rate between real money (€) and experimental currency units (ECU) in this study? <span class='fw-normal ms-2 text-body-tertiary'>(The correct answer is <span class='font-monospace'>1.95583</span>.)</span>"
                 ),
+                min=0,
+                max=100,
                 step=0.00001,
                 render_kw={
                     "class": "flex-grow-0 text-end",

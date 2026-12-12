@@ -54,6 +54,7 @@ class Estimate(Page):
             "estimate": DecimalField(
                 label="Your estimate:",
                 min=0,
+                max=10**18,  # far above any estimate; the true answer is ~10**10
                 addon_end="km",
                 class_wrapper="short-field",
             ),

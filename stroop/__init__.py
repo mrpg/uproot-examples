@@ -139,7 +139,11 @@ class Instructions(Page):
 class Stroop(Page):
     fields = dict(
         response=StringField(render_kw={"type": "hidden"}),
-        reaction_time_ms=DecimalField(render_kw={"type": "hidden"}),
+        reaction_time_ms=DecimalField(
+            render_kw={"type": "hidden"},
+            min=0,
+            max=24 * 60 * 60 * 1000,  # there is no time limit per trial
+        ),
     )
 
     @classmethod
@@ -163,9 +167,6 @@ class Stroop(Page):
     async def validate(page, player: PlayerType, data: dict[str, Any]) -> str | None:
         if data["response"] not in C.COLORS:
             return "Please choose one of the colors."
-
-        if data["reaction_time_ms"] < 0:
-            return "Reaction time must be non-negative."
 
         return None
 

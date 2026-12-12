@@ -28,6 +28,8 @@ class Claim(Page):
         claim=DecimalField(
             label="How much do you claim?",
             addon_start="$",
+            min=0,
+            max=100,
         ),
     )
 
