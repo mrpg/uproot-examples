@@ -26,6 +26,11 @@ dependencies = [
     "schwifty",
 ]
 
+[tool.uv]
+exclude-newer = "25 hours"
+exclude-newer-package = { uproot-science = false }
+python-preference = "system"
+
 [tool.setuptools]
 packages = []
 
